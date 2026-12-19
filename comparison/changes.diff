@@ -1,0 +1,226 @@
+--- comparison/original.txt
++++ EXAMPLE.txt
+@@ -1,5 +1,9 @@
+-Mozilla Public License Version 2.0
+-==================================
++Misanthropic MPL 2.0
++====================
++Custom draft version 0.2
++Custom terms with exclusions. This differs from the Mozilla Public
++License, version 2.0.
++LicenseRef-Misanthropic-MPL-2.0-Draft-0.2
+ 
+ 1. Definitions
+ --------------
+@@ -21,15 +25,7 @@
+     Form, and Modifications of such Source Code Form, in each case
+     including portions thereof.
+ 
+-1.5. "Incompatible With Secondary Licenses"
+-    means
+-
+-    (a) that the initial Contributor has attached the notice described
+-        in Exhibit B to the Covered Software; or
+-
+-    (b) that the Covered Software was made available under the terms of
+-        version 1.1 or earlier of the License, but not also under the
+-        terms of a Secondary License.
++1.5. Reserved
+ 
+ 1.6. "Executable Form"
+     means any form of the work other than Source Code Form.
+@@ -64,31 +60,22 @@
+     made, import, or transfer of either its Contributions or its
+     Contributor Version.
+ 
+-1.12. "Secondary License"
+-    means either the GNU General Public License, Version 2.0, the GNU
+-    Lesser General Public License, Version 2.1, the GNU Affero General
+-    Public License, Version 3.0, or any later versions of those
+-    licenses.
++1.12. Reserved
+ 
+ 1.13. "Source Code Form"
+     means the form of the work preferred for making modifications.
+ 
+ 1.14. "You" (or "Your")
+-    means an individual or a legal entity exercising rights under this
+-    License. For legal entities, "You" includes any entity that
+-    controls, is controlled by, or is under common control with You. For
+-    purposes of this definition, "control" means (a) the power, direct
+-    or indirect, to cause the direction or management of such entity,
+-    whether by contract or otherwise, or (b) ownership of more than
+-    fifty percent (50%) of the outstanding shares or beneficial
+-    ownership of such entity.
++    means an individual or single legal entity exercising rights under
++    this License, assessed separately from each related entity.
+ 
+ 2. License Grants and Conditions
+ --------------------------------
+ 
+ 2.1. Grants
+ 
+-Each Contributor hereby grants You a world-wide, royalty-free,
++Solely within the Scope in Section 2.8, each Contributor hereby
++grants You a world-wide, royalty-free,
+ non-exclusive license:
+ 
+ (a) under intellectual property rights (other than patent or trademark)
+@@ -130,12 +117,7 @@
+ or logos of any Contributor (except as may be necessary to comply with
+ the notice requirements in Section 3.4).
+ 
+-2.4. Subsequent Licenses
+-
+-No Contributor makes additional grants as a result of Your choice to
+-distribute the Covered Software under a subsequent version of this
+-License (see Section 10.2) or under the terms of a Secondary License (if
+-permitted under the terms of Section 3.3).
++2.4. Reserved
+ 
+ 2.5. Representation
+ 
+@@ -154,6 +136,54 @@
+ Sections 3.1, 3.2, 3.3, and 3.4 are conditions of the licenses granted
+ in Section 2.1.
+ 
++2.8. Scope
++
++"Covered Material" means Covered Software to the extent Contributors
++can license it, including its protected portions in Larger Works.
++
++(a) This grant gives no rights to Anthropic, PBC (even if renamed),
++any entity it directly or indirectly controls, or any current employee
++of any of them, including for personal use. Control means the power
++to direct management alone through votes, board appointments or
++contract. You cannot rely on this grant for acts by such a party or
++when acting as its agent. Status is assessed at each act.
++Eligibility can return for future acts when employment or control ends.
++
++(b) Claude means any model in Anthropic's Claude family, including
++any version or renamed deployment, through any provider, intermediary
++or tool, regardless of data retention. This grant excludes acts by
++which You knowingly supply Covered Material to Claude for processing
++or knowingly cause or authorize Claude to read, index, analyze, change
++or otherwise process it, directly or through tools. It also excludes
++knowingly using Covered Material to train or evaluate Claude.
++Knowledge requires actual awareness both of the involvement of Claude
++and of the handling of Covered Material in that operation.
++
++(c) The same limit applies when You knowingly cause or authorize
++Claude to direct a test of Covered Material itself, run it as a target
++or invoke it as a tool, even if Claude receives no code or output.
++Merely loading an unchanged dependency in an ordinary build or test
++of other software is outside this limit, even if Claude starts the
++job, provided Claude neither targets that dependency nor receives
++or otherwise processes its contents under (b).
++
++(d) A subscription, customer relationship or unrelated use of Claude
++does not exclude anyone. These limits follow Covered Material, not
++independent code or results merely used with it. An excluded act does
++not cancel permissions for other acts, undo previously authorized acts
++or affect other recipients' permissions. No onward permission under
++this grant can exceed its scope.
++
++(e) For the excluded parties and acts only, the holders expressly
++reserve rights of reproduction and extraction for text and data mining
++to the extent permitted by law. Independent permissions and rights
++under applicable law, including exceptions, remain unaffected.
++
++(f) This Scope defines both grants, including "have made", throughout
++their term. Eligibility alone does not reinstate terminated rights.
++An act outside this Scope is not by itself a failure to comply for
++purposes of Section 5.1. Independent breaches remain subject to it.
++
+ 3. Responsibilities
+ -------------------
+ 
+@@ -181,19 +211,15 @@
+     License, or sublicense it under different terms, provided that the
+     license for the Executable Form does not attempt to limit or alter
+     the recipients' rights in the Source Code Form under this License.
++    No such sublicense may enlarge the permissions for Covered
++    Material beyond Section 2.8.
+ 
+ 3.3. Distribution of a Larger Work
+ 
+ You may create and distribute a Larger Work under terms of Your choice,
+ provided that You also comply with the requirements of this License for
+-the Covered Software. If the Larger Work is a combination of Covered
+-Software with a work governed by one or more Secondary Licenses, and the
+-Covered Software is not Incompatible With Secondary Licenses, this
+-License permits You to additionally distribute such Covered Software
+-under the terms of such Secondary License(s), so that the recipient of
+-the Larger Work may, at their option, further distribute the Covered
+-Software under the terms of either this License or such Secondary
+-License(s).
++the Covered Software. Terms for a Larger Work cannot enlarge the
++permissions for Covered Material beyond Section 2.8.
+ 
+ 3.4. Notices
+ 
+@@ -323,41 +349,30 @@
+ 10. Versions of the License
+ ---------------------------
+ 
+-10.1. New Versions
++10.1. Fixed Version
+ 
+-Mozilla Foundation is the license steward. Except as provided in Section
+-10.3, no one other than the license steward has the right to modify or
+-publish new versions of this License. Each version will be given a
+-distinguishing version number.
++This License is Misanthropic MPL 2.0 (draft version 0.2). It has no
++license steward with power to change the terms for Covered Software.
+ 
+ 10.2. Effect of New Versions
+ 
+-You may distribute the Covered Software under the terms of the version
+-of the License under which You originally received the Covered Software,
+-or under the terms of any subsequent version published by the license
+-steward.
++This License authorizes distribution of Covered Software only under
++this version, subject to Sections 3.2 and 3.3. No later or alternative
++version applies automatically or at a recipient's election.
+ 
+ 10.3. Modified Versions
+ 
+-If you create software not governed by this License, and you want to
+-create a new license for such software, you may create and use a
+-modified version of this License if you rename the license and remove
+-any references to the name of the license steward (except to note that
+-such modified license differs from this License).
+-
+-10.4. Distributing Source Code Form that is Incompatible With Secondary
+-Licenses
+-
+-If You choose to distribute Source Code Form that is Incompatible With
+-Secondary Licenses under the terms of this version of the License, the
+-notice described in Exhibit B of this License must be attached.
++For software not governed by this License, you may create and use a
++modified version of this License if you rename it and remove references
++to its name and identifier except to state how the new license differs.
++This does not authorize relicensing Covered Software.
+ 
+ Exhibit A - Source Code Form License Notice
+ -------------------------------------------
+ 
+-  This Source Code Form is subject to the terms of the Mozilla Public
+-  License, v. 2.0. If a copy of the MPL was not distributed with this
+-  file, You can obtain one at https://mozilla.org/MPL/2.0/.
++  This Source Code Form is subject to Misanthropic MPL 2.0
++  (draft version 0.2), including the exclusions in Section 2.8. A copy
++  of these terms accompanies this distribution.
+ 
+ If it is not possible or desirable to put the notice in a particular
+ file, then You may include the notice in a location (such as a LICENSE
+@@ -365,9 +380,3 @@
+ for such a notice.
+ 
+ You may add additional accurate notices of copyright ownership.
+-
+-Exhibit B - "Incompatible With Secondary Licenses" Notice
+----------------------------------------------------------
+-
+-  This Source Code Form is "Incompatible With Secondary Licenses", as
+-  defined by the Mozilla Public License, v. 2.0.
